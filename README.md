@@ -134,3 +134,7 @@ When local config is disabled, the plugin asks whether the local file should be 
 The parser is designed for practical Spring Boot configuration structures. Nested scalar values, properties files, simple YAML lists, and block scalar values are supported. More complex YAML structures, such as list items containing maps, would be better handled by a future SnakeYAML-based parse/render flow.
 
 Spring Boot run configuration integration uses IntelliJ's Spring Boot Additional Parameters API through reflection. VM option and environment variable fallback values are also written for other run configuration types.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
