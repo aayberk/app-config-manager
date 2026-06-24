@@ -1,0 +1,35 @@
+<idea-plugin>
+    <id>com.appconfigmanager.intellij</id>
+    <name>App Config Manager</name>
+    <vendor>App Config Manager</vendor>
+
+    <description><![CDATA[
+        <p>App Config Manager helps inspect, compare, and edit Spring Boot application configuration files by module.</p>
+        <ul>
+            <li>Available for JetBrains IDEs with Java support.</li>
+            <li>Supports Spring Boot YAML and properties configuration files.</li>
+            <li>Lists application.yml, application.yaml, application.properties and application-{profile} files per module.</li>
+            <li>Detects active Spring profiles from spring.profiles.active.</li>
+            <li>Shows the effective merged configuration in a custom editor.</li>
+            <li>Highlights overridden values and active profile values.</li>
+            <li>Keeps normal IntelliJ editor behavior when files are opened outside the tool window.</li>
+            <li>Supports editable local override config stored under .idea/app-config-manager.</li>
+            <li>Stores local config as delta overrides instead of copying the whole effective configuration.</li>
+            <li>Updates Spring Boot run configurations with spring.config.additional-location for local overrides.</li>
+            <li>Automatically refreshes when application config files change.</li>
+        </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.java</depends>
+    <depends>com.intellij.properties</depends>
+    <depends>org.jetbrains.plugins.yaml</depends>
+    <depends>org.intellij.plugins.markdown</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+            id="App Configs"
+            anchor="right"
+            factoryClass="com.appconfigmanager.intellij.AppConfigToolWindowFactory"/>
+        <fileEditorProvider implementation="com.appconfigmanager.intellij.AppConfigFileEditorProvider"/>
+    </extensions>
+</idea-plugin>

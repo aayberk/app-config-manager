@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo
+.intellijPlatform/
+gradle/wrapper/gradle-wrapper.jar
